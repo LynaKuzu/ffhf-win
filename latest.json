@@ -1,0 +1,9 @@
+{
+ "version": "395",
+ "zip": "ffhf-windows-v395.zip",
+ "size": 29469683,
+ "sha256": "779889554ba175e465b25dcdc372989c20952c4d660e2b908aa4fea552c4959d",
+ "launcher": "1",
+ "launcherExe": "FFHF-Launcher.exe",
+ "launcherSha256": "282848eb787042f14beffdfd12cda162ac9d400fad627cbce359b7b7ff9b3f6e"
+}

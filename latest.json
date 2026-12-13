@@ -1,8 +1,8 @@
 {
- "version": "397",
- "zip": "ffhf-windows-v397.zip",
- "size": 29470589,
- "sha256": "7d355618b74cf3849dabf1507bcbfa76fb5ec3a0efac1a39731c54bf3610e821",
+ "version": "398",
+ "zip": "ffhf-windows-v398.zip",
+ "size": 29473262,
+ "sha256": "6dce8366d0687799243cabbe8029ff3f05da5d2bf5f25cf747e512d1e8682abe",
  "launcher": "1",
  "launcherExe": "FFHF-Launcher.exe",
  "launcherSha256": "282848eb787042f14beffdfd12cda162ac9d400fad627cbce359b7b7ff9b3f6e"

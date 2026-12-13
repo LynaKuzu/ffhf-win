@@ -5,5 +5,13 @@
  "sha256": "6dce8366d0687799243cabbe8029ff3f05da5d2bf5f25cf747e512d1e8682abe",
  "launcher": "1",
  "launcherExe": "FFHF-Launcher.exe",
- "launcherSha256": "282848eb787042f14beffdfd12cda162ac9d400fad627cbce359b7b7ff9b3f6e"
+ "launcherSha256": "dab37f3c738b51b1b2bc0d6029621b30bbb490d5ef41292fe93c89f4a02b5df3",
+ "mac": {
+  "zip": "ffhf-mac-v398.zip",
+  "size": 29758424,
+  "sha256": "47eb1153d582f7f0885e4169eb122e9e9f14a407a6223e0f16fe8e7b7819ef92",
+  "launcher": "1",
+  "launcherExe": "FFHF-Launcher-mac",
+  "launcherSha256": "c1b70c0457c72f90d078f9bd4fd8844bc6c11c6ff5728e414b139680295d8301"
+ }
 }

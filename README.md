@@ -1,4 +1,4 @@
-# Far From Home Front · Windows launcher
+# Far From Home Front · launcher (Windows and Mac)
 
 **Windows:** download **[FFHF-Launcher.exe](https://github.com/LynaKuzu/ffhf-win/raw/main/FFHF-Launcher.exe)** and run it.
 It installs the game into %LOCALAPPDATA%\FarFromHomeFront (apart from any itch.io copy), keeps it up to date and starts it.
@@ -9,4 +9,4 @@ open it and move **FFHF-Launcher** to Applications. The first time, right-click 
 on macOS 15 you may instead need System Settings → Privacy & Security → Open Anyway). It installs the game into
 ~/Library/Application Support/FarFromHomeFront, keeps it up to date and starts it.
 
-Current build: **v398**
+Current build: **v399**

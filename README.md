@@ -9,4 +9,4 @@ open it and move **FFHF-Launcher** to Applications. The first time, right-click 
 on macOS 15 you may instead need System Settings → Privacy & Security → Open Anyway). It installs the game into
 ~/Library/Application Support/FarFromHomeFront, keeps it up to date and starts it.
 
-Current build: **v399**
+Current build: **v410**

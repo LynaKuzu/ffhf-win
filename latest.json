@@ -1,29 +1,29 @@
 {
- "version": "414",
- "zip": "ffhf-windows-v414.zip",
- "size": 136236969,
- "sha256": "5732f89da7d9fd16ae1b60f981a575f4ba4640366446ab6e27984f4cfd70bf17",
+ "version": "419",
+ "zip": "ffhf-windows-v419.zip",
+ "size": 136249801,
+ "sha256": "1b649a8953836038efcc03cc1c26c81b52e881ef94b8a74f1ecc5e3d95a5ba50",
  "launcher": "2",
  "launcherExe": "FFHF-Launcher.exe",
- "launcherSha256": "f61f9c7961a3e80581cc13d0eccc222d5e213cd588768c366b05b36c4e8e2c4a",
+ "launcherSha256": "f41ba33e9b3984c9dfb840ca167cd7f6874c0f2454defeed11c18d7d21e5eee6",
  "mac": {
-  "zip": "ffhf-mac-v414.zip",
-  "size": 33808283,
-  "sha256": "b25a2bc3fe4538e5d99963390be95d865c5974fc709baee00fa61c3fa70f0c08",
+  "zip": "ffhf-mac-v419.zip",
+  "size": 33821992,
+  "sha256": "e7649326c5431336cefee310eb4c9ec6003d4fea06b569cb8b47949abb46a64d",
   "launcher": "2",
   "launcherExe": "FFHF-Launcher-mac",
-  "launcherSha256": "0570c3d592b9b10091790292b52444e8c8313c19d29b7bfd6c8e52bd5cd985e4"
+  "launcherSha256": "6c4a03560e23a5b68b5187b0d46eb6496a3471f079051f2054a166128de84492"
  },
  "parts": [
   {
-   "name": "ffhf-windows-v414.zip.001",
+   "name": "ffhf-windows-v419.zip.001",
    "size": 95000000,
-   "sha256": "dbc1579cb7f18382b81064ba388b41622166e13338fe3b33ac2edbbf95ed95a9"
+   "sha256": "ca30f3b74cb62059ee2e8b115aed754437808744d22c5ca1e7f0bef59b9b30d8"
   },
   {
-   "name": "ffhf-windows-v414.zip.002",
-   "size": 41236969,
-   "sha256": "134df15fbc66abe6a8f784f9ed659dc97d7ddcc1397fd35660ede795b489969d"
+   "name": "ffhf-windows-v419.zip.002",
+   "size": 41249801,
+   "sha256": "0f9289b73f7cfa0c95a69120b2204f64eb49109a6f8debf810b4b99e3c903bdc"
   }
  ]
 }
